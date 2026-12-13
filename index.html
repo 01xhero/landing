@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo inmobiliario 360°</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=DM+Mono&family=Hanken+Grotesk:wght@400;600&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div id="portada360"></div>
+    <div class="capa">
+      <nav>
+        <span class="mono" id="marca"></span>
+        <div>
+          <button class="pill mono" id="giro" aria-pressed="true">Giro activo</button>
+          <a class="pill mono" href="#catalogo" data-ir>Inmuebles</a>
+        </div>
+      </nav>
+      <div class="titular">
+        <h1>Entra antes<br><em>de visitar.</em></h1>
+        <div class="bajada">
+          <p>Casas y apartamentos para recorrer habitación por habitación, desde donde estés.</p>
+          <button class="enlace mono" id="recorrer">Recorrer esta casa →</button>
+          <a class="enlace mono" href="#catalogo" data-ir>Ver inmuebles</a>
+        </div>
+      </div>
+      <div class="meta mono"><span>Recorridos 360° · Demo con datos de ejemplo</span><span>Arrastra para mirar ↔</span></div>
+      <svg class="gigante" viewBox="0 0 1000 150" aria-hidden="true"><text x="0" y="140" textLength="1000" lengthAdjust="spacingAndGlyphs"></text></svg>
+    </div>
+  </header>
+
+  <section class="bloque claro">
+    <p class="indice mono"><span>01 / 04 · La idea</span><i></i><span>360°</span></p>
+    <h2>Una foto muestra un rincón.<br><em>El recorrido muestra la casa.</em></h2>
+    <p class="texto">Mira el techo, gira hacia la ventana, abre la puerta del siguiente cuarto. Llega a la visita sabiendo si ese espacio es para ti.</p>
+  </section>
+
+  <section class="bloque" id="catalogo">
+    <p class="indice mono"><span>02 / 04 · Inmuebles</span><i></i><span id="conteo"></span></p>
+    <h2>Elige una puerta<br><em>y entra.</em></h2>
+    <form class="filtros mono" id="filtros">
+      <label>Tipo <select name="tipo"><option value="">Todos</option></select></label>
+      <label>Ciudad <select name="ciudad"><option value="">Todas</option></select></label>
+      <label>Habitaciones
+        <select name="hab"><option value="0">Cualquiera</option><option value="2">2 o más</option><option value="3">3 o más</option></select>
+      </label>
+      <label>Precio máximo
+        <select name="precio"><option value="0">Sin límite</option><option value="300000000">$300 millones</option><option value="500000000">$500 millones</option></select>
+      </label>
+    </form>
+    <div class="grid" id="grid"></div>
+    <p class="vacio" id="vacio" hidden>No hay inmuebles con esos filtros.</p>
+  </section>
+
+  <section class="bloque claro">
+    <p class="indice mono"><span>03 / 04 · Cómo funciona</span><i></i><span>3 pasos</span></p>
+    <h2>De la pantalla<br><em>a la visita.</em></h2>
+    <ol class="pasos">
+      <li><span class="mono">01</span><h3>Elige</h3><p>Filtra por ciudad, tipo, habitaciones y precio.</p></li>
+      <li><span class="mono">02</span><h3>Recorre</h3><p>Arrastra para mirar y toca las flechas para pasar de un ambiente a otro.</p></li>
+      <li><span class="mono">03</span><h3>Escríbenos</h3><p>Con un botón nos llega por WhatsApp el inmueble que te interesa.</p></li>
+    </ol>
+  </section>
+
+  <footer class="bloque">
+    <p class="indice mono"><span>04 / 04 · Contacto</span><i></i><span>Hablemos</span></p>
+    <h2>¿Lo viste por dentro?<br><em>Ahora conócelo en persona.</em></h2>
+    <a class="boton" id="contacto" target="_blank" rel="noopener">Agendar por WhatsApp</a>
+    <svg class="gigante relleno" viewBox="0 0 1000 150" aria-hidden="true">
+      <defs><pattern id="foto-marca" patternUnits="userSpaceOnUse" width="1000" height="667" y="-260"><image href="img/loft-salon-1.jpg" width="1000" height="667"/></pattern></defs>
+      <text x="0" y="140" textLength="1000" lengthAdjust="spacingAndGlyphs"></text>
+    </svg>
+  </footer>
+
+  <dialog id="ficha">
+    <button class="cerrar" id="cerrar" aria-label="Cerrar">✕</button>
+    <div class="tabs mono" id="tabs"></div>
+    <div class="escenario">
+      <div id="visor"></div>
+      <img id="foto" alt="" hidden>
+      <video id="video" controls hidden></video>
+    </div>
+    <div class="tira mono" id="tira"></div>
+    <div class="info" id="info"></div>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
