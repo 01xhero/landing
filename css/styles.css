@@ -115,3 +115,25 @@ dialog::backdrop { background:#000d; }
   nav .pill { padding:8px 10px; font-size:.65rem; }
   #marca { max-width:9em; line-height:1.4; }
 }
+
+/* Recorrido con scroll */
+.viaje { height:700vh; height:700svh; }
+.hero { position:sticky; top:0; }
+#portada360 > div { position:absolute !important; inset:0; width:100%; height:100%; }
+.intro { flex:1; display:flex; flex-direction:column; min-height:0; }
+.tarjeta { position:absolute; z-index:3; left:var(--lado); bottom:32px; width:min(360px,calc(100% - 2 * var(--lado))); padding:18px 20px; border:1px solid #e9e4da33; border-radius:12px; background:#0f0f0d99; backdrop-filter:blur(14px); opacity:0; visibility:hidden; transform:translateY(24px); transition:.4s; }
+.tarjeta.visible { opacity:1; visibility:visible; transform:none; }
+.tarjeta h3 { font-family:var(--serif); font-weight:300; font-size:2.4rem; margin:6px 0; }
+.tarjeta p { margin:0; line-height:1.5; }
+.tarjeta > p:first-child { opacity:.6; }
+.tarjeta div { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-top:14px; color:var(--ambar); }
+.tarjeta button { background:var(--hueso); color:var(--tinta); border:0; border-radius:99px; padding:11px 16px; text-transform:uppercase; }
+.avance { position:absolute; z-index:4; left:0; bottom:0; height:3px; width:0; background:var(--ambar); }
+@media (max-height:500px) {
+  .tarjeta { bottom:12px; padding:10px 16px; }
+  .tarjeta h3 { font-size:1.5rem; margin:2px 0; }
+  .tarjeta h3 + p { display:none; }
+  .tarjeta div { margin-top:6px; }
+}
+.hero::after { opacity:var(--velo,1); }
+#portada360 { filter:brightness(.92) saturate(.95); }

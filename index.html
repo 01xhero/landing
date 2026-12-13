@@ -10,16 +10,17 @@
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <header class="hero">
+  <header class="viaje" id="viaje">
+   <div class="hero">
     <div id="portada360"></div>
     <div class="capa">
       <nav>
         <span class="mono" id="marca"></span>
         <div>
-          <button class="pill mono" id="giro" aria-pressed="true">Giro activo</button>
-          <a class="pill mono" href="#catalogo" data-ir>Inmuebles</a>
+          <a class="pill mono" href="#catalogo" data-ir>Saltar recorrido</a>
         </div>
       </nav>
+      <div class="intro" id="intro">
       <div class="titular">
         <h1>Entra antes<br><em>de visitar.</em></h1>
         <div class="bajada">
@@ -28,9 +29,18 @@
           <a class="enlace mono" href="#catalogo" data-ir>Ver inmuebles</a>
         </div>
       </div>
-      <div class="meta mono"><span>Recorridos 360° · Demo con datos de ejemplo</span><span>Arrastra para mirar ↔</span></div>
+      <div class="meta mono"><span>Recorridos 360° · Demo con datos de ejemplo</span><span>Desliza para entrar ↓</span></div>
       <svg class="gigante" viewBox="0 0 1000 150" aria-hidden="true"><text x="0" y="140" textLength="1000" lengthAdjust="spacingAndGlyphs"></text></svg>
+      </div>
     </div>
+    <aside class="tarjeta" id="tarjeta">
+      <p class="mono" id="t-paso"></p>
+      <h3 id="t-nombre"></h3>
+      <p id="t-nota"></p>
+      <div><span class="mono" id="t-area"></span><button class="mono" id="explorar">Explorar en 360° →</button></div>
+    </aside>
+    <i class="avance" id="avance"></i>
+   </div>
   </header>
 
   <section class="bloque claro">
@@ -91,5 +101,6 @@
   <script src="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js"></script>
   <script src="js/data.js"></script>
   <script src="js/app.js"></script>
+  <script src="js/viaje.js"></script>
 </body>
 </html>

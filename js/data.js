@@ -23,11 +23,11 @@ const INMUEBLES = [
     precio: 690000000, habitaciones: 3, banos: 2, area: 210,
     descripcion: "Sala con chimenea, habitación principal con vista al jardín y baño con tina.",
     ambientes: [
-      { id: "casa-sala", nombre: "Sala", fotos: 2, yaw: 40,
+      { id: "casa-sala", nombre: "Sala", area: 48, nota: "Ventanales al jardín y chimenea.", fotos: 2, yaw: 40,
         puntos: [{ a: "casa-habitacion", yaw: -37, pitch: -5 }] },
-      { id: "casa-habitacion", nombre: "Habitación", fotos: 2, yaw: 30,
+      { id: "casa-habitacion", nombre: "Habitación", area: 32, nota: "Clósets empotrados y vista verde.", fotos: 2, yaw: 30,
         puntos: [{ a: "casa-bano", yaw: -82, pitch: -8 }, { a: "casa-sala", yaw: -116, pitch: -8 }] },
-      { id: "casa-bano", nombre: "Baño", fotos: 2, yaw: -40,
+      { id: "casa-bano", nombre: "Baño", area: 14, nota: "Tina, ducha aparte y luz natural.", fotos: 2, yaw: -40,
         puntos: [{ a: "casa-habitacion", yaw: 87, pitch: -8 }] }
     ]
   },

@@ -117,7 +117,7 @@ function verVideo() {
   $("video").src = actual.video;
 }
 
-function abrir(id) {
+function abrir(id, ambienteId) {
   actual = INMUEBLES.find((i) => i.id === id);
   if (!actual) return;
   const texto = encodeURIComponent(`Hola, me interesa "${actual.titulo}" en ${actual.ciudad} (${pesos.format(actual.precio)}).`);
@@ -130,42 +130,19 @@ function abrir(id) {
     </div>
     <a class="wa" target="_blank" rel="noopener" href="https://wa.me/${CONFIG.whatsapp}?text=${texto}">Preguntar por WhatsApp</a>`;
   history.replaceState(null, "", `#${id}`); // enlace que se puede compartir
-  portada?.stopAutoRotate();
   ficha.showModal();
-  ver360();
+  ver360(ambienteId);
 }
 
 filtros.addEventListener("change", pintar);
 $("grid").addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) abrir(c.dataset.id); });
 $("cerrar").onclick = () => ficha.close();
-ficha.addEventListener("close", () => { limpiar(); history.replaceState(null, "", location.pathname + location.search); if (girando) portada?.startAutoRotate(-3); });
+ficha.addEventListener("close", () => { limpiar(); history.replaceState(null, "", location.pathname + location.search); });
 
-// Portada: el primer ambiente de la casa, girando solo.
-const DESTACADO = "casa-campestre";
-let portada = null;
-let girando = !matchMedia("(prefers-reduced-motion: reduce)").matches;
-function pintarGiro() {
-  $("giro").setAttribute("aria-pressed", girando);
-  $("giro").textContent = girando ? "Giro activo" : "Giro pausado";
-}
-$("giro").onclick = () => {
-  girando = !girando; pintarGiro();
-  if (girando) portada?.startAutoRotate(-3); else portada?.stopAutoRotate();
-};
-pintarGiro();
-cargarPano("casa-sala").then(() => {
-  portada = pannellum.viewer("portada360", {
-    type: "equirectangular", panorama: PANOS["casa-sala"], autoLoad: true,
-    yaw: 20, hfov: 110, autoRotate: -3,
-    showControls: false, mouseZoom: false, keyboardZoom: false,
-    draggable: matchMedia("(pointer: fine)").matches // en celular deja hacer scroll
-  });
-  if (ficha.open || !girando) portada.stopAutoRotate();
-});
-$("recorrer").onclick = () => abrir(DESTACADO);
+const DESTACADO = "casa-campestre"; // la casa que se recorre en la portada
 // Bajar al catálogo sin tocar el # que se usa para compartir inmuebles.
 for (const a of document.querySelectorAll("[data-ir]"))
   a.onclick = (e) => { e.preventDefault(); $("catalogo").scrollIntoView({ behavior: "smooth" }); };
 
 pintar();
-if (location.hash) abrir(location.hash.slice(1));
+if (location.hash && location.hash !== "#catalogo") abrir(location.hash.slice(1));
