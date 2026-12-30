@@ -1,0 +1,17 @@
+{
+  "origen": "../02_fotos_reales",
+  "fotos": {
+    "terraza-jardin": "foto-10.jpg",
+    "entrada-letras": "foto-02.jpg",
+    "fachada": "foto-04.jpg",
+    "cocina": "foto-03.jpg",
+    "nevera": "foto-11.jpg",
+    "cama": "foto-09.jpg",
+    "dormitorio": "foto-01.jpg",
+    "dormitorio-escritorio": "foto-12.jpg",
+    "escritorio": "foto-07.jpg",
+    "rincon": "foto-05.jpg",
+    "lavabo": "foto-06.jpg",
+    "ducha": "foto-08.jpg"
+  }
+}

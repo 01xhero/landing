@@ -1,14 +1,13 @@
-# Catálogo inmobiliario 360°
+# Recorrido inmersivo — Oasis Manzanillo del Mar
 
-Demo de un catálogo de casas y apartamentos con recorridos virtuales 360°.
-Los inmuebles, precios y ciudades son datos de ejemplo.
+Paseo por el alojamiento que avanza y retrocede con el scroll. **En desarrollo:** la entrada a la cocina todavía tiene defectos.
 
-## Cómo usarlo
-Abre `index.html` en el navegador (necesita internet para el visor y las fuentes).
+```
+npm install
+npm run dev
+```
 
-## Personalizar
-Nombre, WhatsApp e inmuebles se editan en `js/data.js`.
+- [Estado del proyecto](ESTADO.md)
+- [Tecnologías](docs/TECNOLOGIAS.md)
 
-## Créditos
-- Fotos 360: [Poly Haven](https://polyhaven.com) (CC0)
-- Visor: [Pannellum](https://pannellum.org) (MIT)
+Las imágenes de partida están generadas con IA. Los modelos de IA y los datos intermedios del procesado no están en el repositorio.

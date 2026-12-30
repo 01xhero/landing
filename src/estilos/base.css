@@ -1,0 +1,59 @@
+:root {
+  /* El tablero de letras de la casa: fieltro negro y letras de un blanco cálido. */
+  --fieltro: #141210;
+  --fieltro-hondo: #0c0b0a;
+  --blanco: #f4efe6;
+  --tenue: #b9b1a4;
+  /* El verde de los cojines de la terraza, solo para lo que está activo. */
+  --mar: #93bbae;
+  --margen: clamp(18px, 2.7vw, 46px);
+  --corredera: cubic-bezier(0.65, 0, 0.15, 1);
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  background: var(--fieltro);
+  color: var(--blanco);
+  font: 400 17px/1.45 'Jost Variable', Futura, 'Century Gothic', 'Avenir Next', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+body { margin: 0; }
+h1, h2, p, ul, figure { margin: 0; padding: 0; font-weight: 400; }
+ul { list-style: none; }
+button, input, textarea { font: inherit; color: inherit; letter-spacing: inherit; }
+button { background: none; border: 0; border-radius: 0; padding: 0; cursor: pointer; text-align: inherit; }
+a { color: inherit; text-decoration: none; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--mar); outline-offset: 6px; }
+
+.oculto, .con-recorrido .resumen {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ── Con recorrido: la vista queda fija y las secciones solo dan longitud al scroll ── */
+.con-recorrido { scrollbar-width: none; overscroll-behavior: none; }
+.con-recorrido::-webkit-scrollbar { display: none; }
+#vista { position: fixed; inset: 0 auto auto 0; width: 100vw; height: 100lvh; display: block; touch-action: pan-y; }
+.con-recorrido #camino { position: relative; pointer-events: none; }
+.con-recorrido #camino > section { position: relative; }
+
+/* ── Sin recorrido: la misma visita, en fotografías ── */
+.sin-recorrido #vista { display: none; }
+.sin-recorrido #camino > section[data-menu] { position: relative; min-height: 100svh; display: grid; align-items: end; }
+.sin-recorrido #camino > section:not([data-menu], .cierre-fotos) { display: none; }
+.sin-recorrido #camino img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.sin-recorrido .resumen { position: relative; padding: var(--margen); max-width: 40ch; background: var(--fieltro); }
+.sin-recorrido .resumen h2 { font-size: 2.2rem; line-height: 1.1; margin-bottom: 0.4em; }
+.sin-recorrido .barra { position: sticky; background: var(--fieltro); flex-wrap: wrap; gap: 8px 24px; }
+.cierre-fotos { padding: 12vh var(--margen); display: grid; gap: 24px; justify-items: start; }
+.cierre-fotos h2 { font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.05; }
+.cierre-fotos p { color: var(--tenue); max-width: 46ch; }

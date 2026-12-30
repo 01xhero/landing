@@ -1,0 +1,5 @@
+node_modules/
+dist/
+tools/.trabajo/
+__pycache__/
+*.log

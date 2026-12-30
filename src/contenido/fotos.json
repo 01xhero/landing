@@ -1,0 +1,50 @@
+{
+  "terraza-jardin": [
+    1125,
+    1500
+  ],
+  "entrada-letras": [
+    780,
+    1040
+  ],
+  "fachada": [
+    1040,
+    780
+  ],
+  "cocina": [
+    960,
+    1280
+  ],
+  "nevera": [
+    1125,
+    1500
+  ],
+  "cama": [
+    960,
+    1280
+  ],
+  "dormitorio": [
+    960,
+    1280
+  ],
+  "dormitorio-escritorio": [
+    1125,
+    1500
+  ],
+  "escritorio": [
+    960,
+    1280
+  ],
+  "rincon": [
+    960,
+    1280
+  ],
+  "lavabo": [
+    960,
+    1280
+  ],
+  "ducha": [
+    960,
+    1280
+  ]
+}

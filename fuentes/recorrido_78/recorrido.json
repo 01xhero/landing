@@ -1,0 +1,1015 @@
+{
+  "version": 2,
+  "title": "Recorrido interior ampliado",
+  "total_frames": 78,
+  "new_frames": 60,
+  "existing_frames": 18,
+  "alternative_frames": 6,
+  "width": 1672,
+  "height": 941,
+  "notes": "Todas las imágenes del recorrido son generadas con IA. Orden revisado visualmente; las tomas son puntos de vista aproximados, no una reconstrucción 3D. No añadir automáticamente las alternativas.",
+  "frames": [
+    {
+      "index": 1,
+      "path": "01_recorrido_principal/01_terraza_vista_general.jpg",
+      "section": "Terraza",
+      "description": "En la terraza, puerta abierta al fondo",
+      "type": "ancla_anterior",
+      "original_index": 1,
+      "generated": true
+    },
+    {
+      "index": 2,
+      "path": "02_fotogramas_intermedios/01_01_acercamiento_terraza.jpg",
+      "section": "Terraza",
+      "description": "Acercamiento desde terraza · paso 1/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        1,
+        2
+      ],
+      "step": 1,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 3,
+      "path": "02_fotogramas_intermedios/01_02_acercamiento_terraza.jpg",
+      "section": "Terraza",
+      "description": "Acercamiento desde terraza · paso 2/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        1,
+        2
+      ],
+      "step": 2,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 4,
+      "path": "02_fotogramas_intermedios/01_03_acercamiento_terraza.jpg",
+      "section": "Terraza",
+      "description": "Acercamiento desde terraza · paso 3/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        1,
+        2
+      ],
+      "step": 3,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 5,
+      "path": "01_recorrido_principal/02_acercamiento_puerta_exterior.jpg",
+      "section": "Terraza",
+      "description": "Dos pasos hacia la puerta corredera",
+      "type": "ancla_anterior",
+      "original_index": 2,
+      "generated": true
+    },
+    {
+      "index": 6,
+      "path": "02_fotogramas_intermedios/02_01_puerta_exterior.jpg",
+      "section": "Entrada",
+      "description": "Acercamiento al marco de vidrio · paso 1/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        2,
+        3
+      ],
+      "step": 1,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 7,
+      "path": "02_fotogramas_intermedios/02_02_puerta_exterior.jpg",
+      "section": "Entrada",
+      "description": "Acercamiento al marco de vidrio · paso 2/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        2,
+        3
+      ],
+      "step": 2,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 8,
+      "path": "02_fotogramas_intermedios/02_03_puerta_exterior.jpg",
+      "section": "Entrada",
+      "description": "Acercamiento al marco de vidrio · paso 3/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        2,
+        3
+      ],
+      "step": 3,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 9,
+      "path": "02_fotogramas_intermedios/02_04_puerta_exterior.jpg",
+      "section": "Entrada",
+      "description": "Acercamiento al marco de vidrio · paso 4/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        2,
+        3
+      ],
+      "step": 4,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 10,
+      "path": "01_recorrido_principal/03_umbral_puerta_exterior.jpg",
+      "section": "Entrada",
+      "description": "En el marco de la puerta, antes de cruzarlo",
+      "type": "ancla_anterior",
+      "original_index": 3,
+      "generated": true
+    },
+    {
+      "index": 11,
+      "path": "02_fotogramas_intermedios/03_01_cruce_puerta_exterior.jpg",
+      "section": "Entrada",
+      "description": "Cruce de la puerta de vidrio · paso 1/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        3,
+        4
+      ],
+      "step": 1,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 12,
+      "path": "02_fotogramas_intermedios/03_02_cruce_puerta_exterior.jpg",
+      "section": "Entrada",
+      "description": "Cruce de la puerta de vidrio · paso 2/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        3,
+        4
+      ],
+      "step": 2,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 13,
+      "path": "02_fotogramas_intermedios/03_03_cruce_puerta_exterior.jpg",
+      "section": "Entrada",
+      "description": "Cruce de la puerta de vidrio · paso 3/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        3,
+        4
+      ],
+      "step": 3,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 14,
+      "path": "02_fotogramas_intermedios/03_04_cruce_puerta_exterior.jpg",
+      "section": "Entrada",
+      "description": "Cruce de la puerta de vidrio · paso 4/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        3,
+        4
+      ],
+      "step": 4,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 15,
+      "path": "01_recorrido_principal/04_cruzando_a_cocina.jpg",
+      "section": "Entrada",
+      "description": "Primer paso al interior; marco exterior a la izquierda",
+      "type": "ancla_anterior",
+      "original_index": 4,
+      "generated": true
+    },
+    {
+      "index": 16,
+      "path": "02_fotogramas_intermedios/04_01_entrada_cocina.jpg",
+      "section": "Cocina",
+      "description": "Avance dentro de la cocina · paso 1/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        4,
+        5
+      ],
+      "step": 1,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 17,
+      "path": "02_fotogramas_intermedios/04_02_entrada_cocina.jpg",
+      "section": "Cocina",
+      "description": "Avance dentro de la cocina · paso 2/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        4,
+        5
+      ],
+      "step": 2,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 18,
+      "path": "02_fotogramas_intermedios/04_03_entrada_cocina.jpg",
+      "section": "Cocina",
+      "description": "Avance dentro de la cocina · paso 3/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        4,
+        5
+      ],
+      "step": 3,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 19,
+      "path": "01_recorrido_principal/05_interior_cocina.jpg",
+      "section": "Cocina",
+      "description": "Cocina completa, abertura al dormitorio hacia la derecha",
+      "type": "ancla_anterior",
+      "original_index": 5,
+      "generated": true
+    },
+    {
+      "index": 20,
+      "path": "02_fotogramas_intermedios/05_01_giro_cocina_dormitorio.jpg",
+      "section": "Cocina",
+      "description": "Giro hacia el dormitorio · paso 1/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        5,
+        6
+      ],
+      "step": 1,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 21,
+      "path": "02_fotogramas_intermedios/05_02_giro_cocina_dormitorio.jpg",
+      "section": "Cocina",
+      "description": "Giro hacia el dormitorio · paso 2/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        5,
+        6
+      ],
+      "step": 2,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 22,
+      "path": "02_fotogramas_intermedios/05_03_giro_cocina_dormitorio.jpg",
+      "section": "Cocina",
+      "description": "Giro hacia el dormitorio · paso 3/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        5,
+        6
+      ],
+      "step": 3,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 23,
+      "path": "02_fotogramas_intermedios/05_04_giro_cocina_dormitorio.jpg",
+      "section": "Cocina",
+      "description": "Giro hacia el dormitorio · paso 4/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        5,
+        6
+      ],
+      "step": 4,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 24,
+      "path": "01_recorrido_principal/06_giro_hacia_dormitorio.jpg",
+      "section": "Cocina",
+      "description": "Giro hacia la puerta del dormitorio; cocina aún visible",
+      "type": "ancla_anterior",
+      "original_index": 6,
+      "generated": true
+    },
+    {
+      "index": 25,
+      "path": "02_fotogramas_intermedios/06_01_avance_hacia_dormitorio.jpg",
+      "section": "Cocina",
+      "description": "Acercamiento a la puerta del dormitorio · paso 1/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        6,
+        7
+      ],
+      "step": 1,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 26,
+      "path": "02_fotogramas_intermedios/06_02_avance_hacia_dormitorio.jpg",
+      "section": "Cocina",
+      "description": "Acercamiento a la puerta del dormitorio · paso 2/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        6,
+        7
+      ],
+      "step": 2,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 27,
+      "path": "02_fotogramas_intermedios/06_03_avance_hacia_dormitorio.jpg",
+      "section": "Cocina",
+      "description": "Acercamiento a la puerta del dormitorio · paso 3/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        6,
+        7
+      ],
+      "step": 3,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 28,
+      "path": "02_fotogramas_intermedios/06_04_avance_hacia_dormitorio.jpg",
+      "section": "Cocina",
+      "description": "Acercamiento a la puerta del dormitorio · paso 4/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        6,
+        7
+      ],
+      "step": 4,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 29,
+      "path": "01_recorrido_principal/07_acercamiento_dormitorio.jpg",
+      "section": "Cocina",
+      "description": "Avance hacia el marco de madera",
+      "type": "ancla_anterior",
+      "original_index": 7,
+      "generated": true
+    },
+    {
+      "index": 30,
+      "path": "02_fotogramas_intermedios/07_01_umbral_dormitorio.jpg",
+      "section": "Dormitorio",
+      "description": "Paso hacia el umbral del dormitorio · paso 1/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        7,
+        8
+      ],
+      "step": 1,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 31,
+      "path": "02_fotogramas_intermedios/07_02_umbral_dormitorio.jpg",
+      "section": "Dormitorio",
+      "description": "Paso hacia el umbral del dormitorio · paso 2/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        7,
+        8
+      ],
+      "step": 2,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 32,
+      "path": "02_fotogramas_intermedios/07_03_umbral_dormitorio.jpg",
+      "section": "Dormitorio",
+      "description": "Paso hacia el umbral del dormitorio · paso 3/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        7,
+        8
+      ],
+      "step": 3,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 33,
+      "path": "02_fotogramas_intermedios/07_04_umbral_dormitorio.jpg",
+      "section": "Dormitorio",
+      "description": "Paso hacia el umbral del dormitorio · paso 4/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        7,
+        8
+      ],
+      "step": 4,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 34,
+      "path": "01_recorrido_principal/08_umbral_dormitorio.jpg",
+      "section": "Dormitorio",
+      "description": "Cruce del umbral con las dos camas visibles",
+      "type": "ancla_anterior",
+      "original_index": 8,
+      "generated": true
+    },
+    {
+      "index": 35,
+      "path": "02_fotogramas_intermedios/08_01_cruce_dormitorio.jpg",
+      "section": "Dormitorio",
+      "description": "Entrada al dormitorio · paso 1/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        8,
+        9
+      ],
+      "step": 1,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 36,
+      "path": "02_fotogramas_intermedios/08_02_cruce_dormitorio.jpg",
+      "section": "Dormitorio",
+      "description": "Entrada al dormitorio · paso 2/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        8,
+        9
+      ],
+      "step": 2,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 37,
+      "path": "02_fotogramas_intermedios/08_03_cruce_dormitorio.jpg",
+      "section": "Dormitorio",
+      "description": "Entrada al dormitorio · paso 3/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        8,
+        9
+      ],
+      "step": 3,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 38,
+      "path": "01_recorrido_principal/09_interior_dormitorio.jpg",
+      "section": "Dormitorio",
+      "description": "Vista general de la cama doble y litera",
+      "type": "ancla_anterior",
+      "original_index": 9,
+      "generated": true
+    },
+    {
+      "index": 39,
+      "path": "02_fotogramas_intermedios/09_01_giro_cama_litera.jpg",
+      "section": "Dormitorio",
+      "description": "Giro de la cama doble a la litera · paso 1/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        9,
+        10
+      ],
+      "step": 1,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 40,
+      "path": "02_fotogramas_intermedios/09_02_giro_cama_litera.jpg",
+      "section": "Dormitorio",
+      "description": "Giro de la cama doble a la litera · paso 2/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        9,
+        10
+      ],
+      "step": 2,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 41,
+      "path": "02_fotogramas_intermedios/09_03_giro_cama_litera.jpg",
+      "section": "Dormitorio",
+      "description": "Giro de la cama doble a la litera · paso 3/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        9,
+        10
+      ],
+      "step": 3,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 42,
+      "path": "02_fotogramas_intermedios/09_04_giro_cama_litera.jpg",
+      "section": "Dormitorio",
+      "description": "Giro de la cama doble a la litera · paso 4/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        9,
+        10
+      ],
+      "step": 4,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 43,
+      "path": "01_recorrido_principal/10_giro_litera.jpg",
+      "section": "Dormitorio",
+      "description": "Primer giro a la derecha: litera y esquina del escritorio",
+      "type": "ancla_anterior",
+      "original_index": 10,
+      "generated": true
+    },
+    {
+      "index": 44,
+      "path": "02_fotogramas_intermedios/10_01_giro_litera_escritorio.jpg",
+      "section": "Dormitorio",
+      "description": "Giro de la litera hacia el escritorio · paso 1/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        10,
+        11
+      ],
+      "step": 1,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 45,
+      "path": "02_fotogramas_intermedios/10_02_giro_litera_escritorio.jpg",
+      "section": "Dormitorio",
+      "description": "Giro de la litera hacia el escritorio · paso 2/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        10,
+        11
+      ],
+      "step": 2,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 46,
+      "path": "02_fotogramas_intermedios/10_03_giro_litera_escritorio.jpg",
+      "section": "Dormitorio",
+      "description": "Giro de la litera hacia el escritorio · paso 3/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        10,
+        11
+      ],
+      "step": 3,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 47,
+      "path": "02_fotogramas_intermedios/10_04_giro_litera_escritorio.jpg",
+      "section": "Dormitorio",
+      "description": "Giro de la litera hacia el escritorio · paso 4/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        10,
+        11
+      ],
+      "step": 4,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 48,
+      "path": "01_recorrido_principal/11_giro_escritorio.jpg",
+      "section": "Dormitorio",
+      "description": "Segundo giro: litera, escritorio y puerta del baño",
+      "type": "ancla_anterior",
+      "original_index": 11,
+      "generated": true
+    },
+    {
+      "index": 49,
+      "path": "02_fotogramas_intermedios/11_01_giro_escritorio.jpg",
+      "section": "Dormitorio",
+      "description": "Giro desde el escritorio hacia la puerta · paso 1/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        11,
+        12
+      ],
+      "step": 1,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 50,
+      "path": "02_fotogramas_intermedios/11_02_giro_escritorio.jpg",
+      "section": "Dormitorio",
+      "description": "Giro desde el escritorio hacia la puerta · paso 2/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        11,
+        12
+      ],
+      "step": 2,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 51,
+      "path": "02_fotogramas_intermedios/11_03_giro_escritorio.jpg",
+      "section": "Dormitorio",
+      "description": "Giro desde el escritorio hacia la puerta · paso 3/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        11,
+        12
+      ],
+      "step": 3,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 52,
+      "path": "01_recorrido_principal/12_escritorio_y_puerta.jpg",
+      "section": "Dormitorio",
+      "description": "Escritorio con pasillo del baño visible",
+      "type": "ancla_anterior",
+      "original_index": 12,
+      "generated": true
+    },
+    {
+      "index": 53,
+      "path": "02_fotogramas_intermedios/12_01_giro_hacia_pasillo.jpg",
+      "section": "Pasillo",
+      "description": "Giro hacia el pasillo · paso 1/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        12,
+        13
+      ],
+      "step": 1,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 54,
+      "path": "02_fotogramas_intermedios/12_02_giro_hacia_pasillo.jpg",
+      "section": "Pasillo",
+      "description": "Giro hacia el pasillo · paso 2/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        12,
+        13
+      ],
+      "step": 2,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 55,
+      "path": "02_fotogramas_intermedios/12_03_giro_hacia_pasillo.jpg",
+      "section": "Pasillo",
+      "description": "Giro hacia el pasillo · paso 3/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        12,
+        13
+      ],
+      "step": 3,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 56,
+      "path": "02_fotogramas_intermedios/12_04_giro_hacia_pasillo.jpg",
+      "section": "Pasillo",
+      "description": "Giro hacia el pasillo · paso 4/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        12,
+        13
+      ],
+      "step": 4,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 57,
+      "path": "01_recorrido_principal/13_acercamiento_pasillo.jpg",
+      "section": "Pasillo",
+      "description": "Giro al pasillo, con escritorio a la izquierda",
+      "type": "ancla_anterior",
+      "original_index": 13,
+      "generated": true
+    },
+    {
+      "index": 58,
+      "path": "02_fotogramas_intermedios/13_01_entrada_pasillo.jpg",
+      "section": "Pasillo",
+      "description": "Acercamiento al pasillo · paso 1/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        13,
+        14
+      ],
+      "step": 1,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 59,
+      "path": "02_fotogramas_intermedios/13_02_entrada_pasillo.jpg",
+      "section": "Pasillo",
+      "description": "Acercamiento al pasillo · paso 2/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        13,
+        14
+      ],
+      "step": 2,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 60,
+      "path": "02_fotogramas_intermedios/13_03_entrada_pasillo.jpg",
+      "section": "Pasillo",
+      "description": "Acercamiento al pasillo · paso 3/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        13,
+        14
+      ],
+      "step": 3,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 61,
+      "path": "01_recorrido_principal/14_inicio_pasillo.jpg",
+      "section": "Pasillo",
+      "description": "Primer paso en el pasillo",
+      "type": "ancla_anterior",
+      "original_index": 14,
+      "generated": true
+    },
+    {
+      "index": 62,
+      "path": "02_fotogramas_intermedios/14_01_avance_pasillo.jpg",
+      "section": "Pasillo",
+      "description": "Avance por el corredor · paso 1/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        14,
+        15
+      ],
+      "step": 1,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 63,
+      "path": "02_fotogramas_intermedios/14_02_avance_pasillo.jpg",
+      "section": "Pasillo",
+      "description": "Avance por el corredor · paso 2/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        14,
+        15
+      ],
+      "step": 2,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 64,
+      "path": "02_fotogramas_intermedios/14_03_avance_pasillo.jpg",
+      "section": "Pasillo",
+      "description": "Avance por el corredor · paso 3/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        14,
+        15
+      ],
+      "step": 3,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 65,
+      "path": "01_recorrido_principal/15_mitad_pasillo.jpg",
+      "section": "Pasillo",
+      "description": "Avance hacia la segunda puerta",
+      "type": "ancla_anterior",
+      "original_index": 15,
+      "generated": true
+    },
+    {
+      "index": 66,
+      "path": "02_fotogramas_intermedios/15_01_umbral_bano.jpg",
+      "section": "Baño",
+      "description": "Cruce del umbral del baño · paso 1/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        15,
+        16
+      ],
+      "step": 1,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 67,
+      "path": "02_fotogramas_intermedios/15_02_umbral_bano.jpg",
+      "section": "Baño",
+      "description": "Cruce del umbral del baño · paso 2/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        15,
+        16
+      ],
+      "step": 2,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 68,
+      "path": "02_fotogramas_intermedios/15_03_umbral_bano.jpg",
+      "section": "Baño",
+      "description": "Cruce del umbral del baño · paso 3/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        15,
+        16
+      ],
+      "step": 3,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 69,
+      "path": "01_recorrido_principal/16_umbral_bano.jpg",
+      "section": "Baño",
+      "description": "Cruce del marco del baño y vista del lavamanos",
+      "type": "ancla_anterior",
+      "original_index": 16,
+      "generated": true
+    },
+    {
+      "index": 70,
+      "path": "02_fotogramas_intermedios/16_01_giro_entrada_bano.jpg",
+      "section": "Baño",
+      "description": "Giro junto al lavamanos y sanitario · paso 1/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        16,
+        17
+      ],
+      "step": 1,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 71,
+      "path": "02_fotogramas_intermedios/16_02_giro_entrada_bano.jpg",
+      "section": "Baño",
+      "description": "Giro junto al lavamanos y sanitario · paso 2/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        16,
+        17
+      ],
+      "step": 2,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 72,
+      "path": "02_fotogramas_intermedios/16_03_giro_entrada_bano.jpg",
+      "section": "Baño",
+      "description": "Giro junto al lavamanos y sanitario · paso 3/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        16,
+        17
+      ],
+      "step": 3,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 73,
+      "path": "02_fotogramas_intermedios/16_04_giro_entrada_bano.jpg",
+      "section": "Baño",
+      "description": "Giro junto al lavamanos y sanitario · paso 4/4",
+      "type": "intermedio_nuevo",
+      "between": [
+        16,
+        17
+      ],
+      "step": 4,
+      "steps_in_gap": 4,
+      "generated": true
+    },
+    {
+      "index": 74,
+      "path": "01_recorrido_principal/17_entrada_bano_giro.jpg",
+      "section": "Baño",
+      "description": "Entrada al baño y giro hacia la zona de ducha",
+      "type": "ancla_anterior",
+      "original_index": 17,
+      "generated": true
+    },
+    {
+      "index": 75,
+      "path": "02_fotogramas_intermedios/17_01_giro_interior_bano.jpg",
+      "section": "Baño",
+      "description": "Giro en el interior del baño · paso 1/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        17,
+        18
+      ],
+      "step": 1,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 76,
+      "path": "02_fotogramas_intermedios/17_02_giro_interior_bano.jpg",
+      "section": "Baño",
+      "description": "Giro en el interior del baño · paso 2/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        17,
+        18
+      ],
+      "step": 2,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 77,
+      "path": "02_fotogramas_intermedios/17_03_giro_interior_bano.jpg",
+      "section": "Baño",
+      "description": "Giro en el interior del baño · paso 3/3",
+      "type": "intermedio_nuevo",
+      "between": [
+        17,
+        18
+      ],
+      "step": 3,
+      "steps_in_gap": 3,
+      "generated": true
+    },
+    {
+      "index": 78,
+      "path": "01_recorrido_principal/18_interior_bano.jpg",
+      "section": "Baño",
+      "description": "Vista amplia del baño, sin necesidad de cruzar otra puerta",
+      "type": "ancla_anterior",
+      "original_index": 18,
+      "generated": true
+    }
+  ]
+}
